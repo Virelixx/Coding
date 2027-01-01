@@ -701,7 +701,7 @@ class Solution23 {
 
 
 // LINEAR SEARCH
-class practice{
+class practice9{
     public static void main(String[] args){
         int i;
         int[] arr = {3,8,1,9,4};
@@ -749,7 +749,7 @@ class practice1{
             numbers[i] = sc.nextInt();
         }
 
-        int x = sc.nextInt();
+        sc.nextInt();
 
         for(int i=0;i<numbers.length;i++)
         {
@@ -812,5 +812,23 @@ class practice3{
                     System.out.println("Found at "+i+ " "+j);}
             }
         }
+    }
+}
+
+
+// Finding largest in an array (Striver)(Optimum)
+class striver{
+     public static void main(String[] args) {
+       int n = 5;
+       int[] arr = {3, 2, 1, 5, 2};
+       int largest = arr[0];
+       for(int i=0;i<n;i++)
+       {
+            if(arr[i]>largest){
+                largest = arr[i];
+            }
+       }
+     System.out.println(largest);
+
     }
 }

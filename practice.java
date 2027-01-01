@@ -1,15 +1,16 @@
-import java.util.Scanner;
-public class practice{
-    public static void main(String[] args) {
-       int a[] = {1 , 2, 4, 6, 8, 3, 5};
-       int largest = a[0]; 
-       for(int i=0;i<a.length;i++)
+public class practice {
+     public static void main(String[] args) {
+       int n = 5;
+       int[] arr = {3, 2, 1, 5, 2};
+       int largest = arr[0];
+       for(int i=0;i<n;i++)
        {
-        if (a[i]>largest)
-            largest = a[i];
+            if(arr[i]>largest){
+                largest = arr[i];
+            }
        }
-       System.out.print(largest);
-       
+     System.out.println(largest);
+
     }
 }
-//
+

@@ -216,7 +216,7 @@ class solution{
     public void largest(int i){
         int[] arr = {3,8,1,9,4};
         int max = arr[0];
-        for(i=1;i < arr.length, i++)
+        for(i=1;i < arr.length; i++)
         {
             if(arr[i]>max)
             {
