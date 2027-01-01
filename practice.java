@@ -1,16 +1,22 @@
+import java.util.Arrays;
 public class practice {
      public static void main(String[] args) {
-       int n = 5;
-       int[] arr = {3, 2, 1, 5, 2};
-       int largest = arr[0];
-       for(int i=0;i<n;i++)
+      
+      
+       int[] arr = {1,2,4,7,7,5};
+       Arrays.sort(arr);
+       int slargest = -1;
+       int n = arr.length;
+       int largest = arr[n-1];
+       for(int i=n-2;i>=0;i--)
        {
-            if(arr[i]>largest){
-                largest = arr[i];
+            if(arr[i]!=largest){
+                slargest = arr[i];
+                break;
             }
        }
-     System.out.println(largest);
+       System.out.println(slargest);
 
-    }
+   }
 }
 
