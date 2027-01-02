@@ -833,7 +833,7 @@ class striver{
     }
 }
 
-// Seconf largest element (BRUTE)
+// Second largest element (BRUTE)
 // import java.util.Arrays;
 // public class practice {
 //      public static void main(String[] args) {
@@ -855,4 +855,26 @@ class striver{
 
 //    }
 // }
+
+// Second largest element (OPTIMUM)
+class Striver2 {
+    public int secondLargestElement(int[] nums) {
+        long largest = Long.MIN_VALUE;
+        long second = Long.MIN_VALUE;
+
+        for (int x : nums) {
+            if (x > largest) {
+                second = largest;
+                largest = x;
+            } else if (x < largest && x > second) {
+                second = x;
+            }
+        }
+
+        if (second == Long.MIN_VALUE) {
+            return -1;
+        }
+        return (int) second;
+    }
+}
 
